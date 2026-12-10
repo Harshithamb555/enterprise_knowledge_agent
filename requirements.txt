@@ -1,0 +1,14 @@
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-dotenv==1.2.4
+pypdf==6.17.0
+langchain-core==1.8.5
+langchain-community==0.4.2
+langchain-openai==1.8.5
+langchain-qdrant==1.2.0
+langchain-text-splitters==1.2.0
+langgraph==1.2.25
+qdrant-client==1.15.1
+mcp==1.30.0
